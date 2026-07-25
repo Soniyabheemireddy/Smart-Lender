@@ -1,0 +1,8 @@
+applications:
+- name: smart-lender-ml
+  memory: 512M
+  instances: 1
+  buildpacks:
+    - python_buildpack
+  env:
+    FLASK_ENV: production
